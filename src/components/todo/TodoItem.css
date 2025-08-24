@@ -1,0 +1,51 @@
+.todo-item {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text {
+  flex: 1;
+  cursor: pointer;
+}
+
+.text.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.btn {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit, .save, .delete {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.edit { background: #ffa500; color: white; }
+.edit:hover { background: #e69500; }
+
+.save { background: #4caf50; color: white; }
+.save:hover { background: #3d8c40; }
+
+.delete { background: #f44336; color: white; }
+.delete:hover { background: #d32f2f; }
